@@ -1,0 +1,38 @@
+Password Cracking Attacks — Research
+
+1. Brute Force Attack
+   - Method: Systematically tries every possible character combination until the correct password is found.
+   - Strength: Guaranteed to find the password eventually.
+   - Weakness: Time and computational power required increase exponentially with password length and complexity.
+   - Defense: Use long, complex passwords; implement account lockout policies.
+
+2. Dictionary Attack
+   - Method: Uses a precompiled list of common words and phrases to guess the password.
+   - Often combined with variations like adding numbers or symbols to dictionary words.
+   - Defense: Avoid dictionary words or simple variations; use random strings or passphrases.
+
+3. Hybrid Attack
+   - Method: Combines dictionary attack with brute force by adding permutations to dictionary words.
+   - Example: Tries "Password1", "Password!", etc.
+   - Defense: Avoid predictable modifications of common words.
+
+4. Credential Stuffing
+   - Method: Uses previously breached username-password pairs to log into accounts.
+   - Relies on users reusing passwords across multiple sites.
+   - Defense: Never reuse passwords; enable 2FA.
+
+5. Rainbow Table Attack
+   - Method: Uses precomputed hash tables to quickly reverse hashed passwords.
+   - Requires that the password hashes are available to the attacker.
+   - Defense: Use strong, unique passwords; ensure sites use salted hashes.
+
+6. Phishing
+   - Method: Tricks users into revealing their password via fake websites or emails.
+   - Defense: Verify URLs, use browser security features, avoid clicking suspicious links.
+
+7. Keylogging
+   - Method: Malware records keystrokes to capture entered passwords.
+   - Defense: Keep systems updated, use anti-malware tools, and avoid downloading suspicious files.
+
+Summary:
+Password security relies on length, complexity, uniqueness, and safe storage. Strong, unique passwords combined with 2FA significantly reduce the risk of successful attacks.
